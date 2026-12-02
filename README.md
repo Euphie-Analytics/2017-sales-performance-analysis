@@ -56,7 +56,7 @@ All 816 orders were recorded as shipped. However, 265 orders (32.5%) had shippin
 ## Project Deliverables
 ![2017 Sales Dashboard](2017-sales-dashboard.png)
 
-The repository will include:
+Project Files:
 
 - Original Excel workbook.
 - Interactive Excel dashboard.
