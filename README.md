@@ -58,9 +58,9 @@ All 816 orders were recorded as shipped. However, 265 orders (32.5%) had shippin
 
 Project Files:
 
-- Download the Excel Workbook
-- View the Interactive Dashboard
-- View the Full Project Report
+- [Download the Excel Workbook](./2017%20Order%20Data%20Project.xlsx)
+- [View the Full Project Report](./2017%20Sales%20Performance%20Portfolio%20Report.pdf)
+- [View the Dashboard Screenshot](./2017-sales-dashboard.png)
 
 ## Conclusion
 
