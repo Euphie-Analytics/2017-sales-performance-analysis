@@ -58,9 +58,9 @@ All 816 orders were recorded as shipped. However, 265 orders (32.5%) had shippin
 
 Project Files:
 
-- Original Excel workbook.
-- Interactive Excel dashboard.
-- Detailed project report.
+- Download the Excel Workbook
+- View the Interactive Dashboard
+- View the Full Project Report
 
 ## Conclusion
 
