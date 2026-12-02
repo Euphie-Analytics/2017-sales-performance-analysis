@@ -54,6 +54,7 @@ All 816 orders were recorded as shipped. However, 265 orders (32.5%) had shippin
 - Monitor monthly sales trends to support better business planning.
 
 ## Project Deliverables
+![2017 Sales Dashboard](2017-sales-dashboard.png)
 
 The repository will include:
 
